@@ -1,0 +1,7 @@
+# mediapipe brings its own OpenCV (opencv-contrib-python). Adding opencv-python would clash with it.
+mediapipe>=1.5,<2
+cv2-enumerate-cameras>=1.4,<2
+PySide6-Essentials>=6.12,<7
+scikit-learn>=1.10,<2
+numpy>=2,<3
+pytest>=9,<10

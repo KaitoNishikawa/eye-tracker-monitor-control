@@ -1,0 +1,11 @@
+# Personal: face and eye measurements, monitor serial numbers, usage log
+/data/
+
+# Downloaded by run.sh
+/models/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
